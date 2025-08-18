@@ -44,7 +44,7 @@ namespace LearningConsole
             }
             else
             {
-                return "E";
+                return "F";
             }
 
         }
@@ -62,7 +62,7 @@ namespace LearningConsole
 
             double avg = CalculateAverage(a);
 
-            Console.WriteLine($"Average: {avg:0.00}");
+            Console.WriteLine($"Average Score: {avg:0.00}");
             Console.WriteLine("Grade: " + DetermineGrade(avg));
 
         }
