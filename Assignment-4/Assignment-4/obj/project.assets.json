@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Administrator\\source\\repos\\Assignment-4\\Assignment-4\\Assignment-4.csproj",
+      "projectUniqueName": "C:\\Users\\Administrator\\Downloads\\temp\\ust_aug25_dotnet\\Assignment-4\\Assignment-4\\Assignment-4.csproj",
       "projectName": "Assignment-4",
-      "projectPath": "C:\\Users\\Administrator\\source\\repos\\Assignment-4\\Assignment-4\\Assignment-4.csproj",
+      "projectPath": "C:\\Users\\Administrator\\Downloads\\temp\\ust_aug25_dotnet\\Assignment-4\\Assignment-4\\Assignment-4.csproj",
       "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Administrator\\source\\repos\\Assignment-4\\Assignment-4\\obj\\",
+      "outputPath": "C:\\Users\\Administrator\\Downloads\\temp\\ust_aug25_dotnet\\Assignment-4\\Assignment-4\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
