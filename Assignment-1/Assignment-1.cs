@@ -1,4 +1,6 @@
-﻿using System;
+
+ASSIGNMENT - Student Grade Calculator
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
